@@ -27,7 +27,7 @@
   },
   "homepage": "https://github.com/Elfsquad/forge-viewer#readme",
   "dependencies": {
-    "@elfsquad/configurator": "^3.6.12"
+    "@elfsquad/configurator": "^3.6.21"
   },
   "devDependencies": {
     "@types/forge-viewer": "7.89",
